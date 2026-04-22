@@ -186,11 +186,3 @@ curl -X POST https://vibecheck-api-c1rc.onrender.com/vibe \
 | Slow first load | Render free tier cold start (~30s) |
 
 ---
-
-## 👩‍💻 Author
-
-**Kaviya Ganesh** — [@Kaviya-Ganesh](https://github.com/Kaviya-Ganesh)
-
----
-
-<p align="center">Made with ✨ vibes and ☕ caffeine</p>
