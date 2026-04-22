@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+groq
+firebase-admin
+python-dotenv
+pydantic
+requests
